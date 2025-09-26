@@ -1,0 +1,41 @@
+[
+    {
+        "id": "ORD-20250926-1582",
+        "customer_name": "asd",
+        "customer_email": "qwe@221.COM",
+        "customer_address": "zxc",
+        "customer_city": "xc",
+        "customer_zip": "123",
+        "items": [
+            {
+                "product": {
+                    "id": 2,
+                    "name": "Black Denim Jacket",
+                    "price": 89.99,
+                    "description": "Slim-fit denim jacket in classic black. Versatile piece for any wardrobe.",
+                    "category": "tops",
+                    "image": "black-jacket.jpg",
+                    "stock": 8,
+                    "timestamp": "2025-01-16 14:20:00"
+                },
+                "quantity": 5
+            },
+            {
+                "product": {
+                    "id": 5,
+                    "name": "White Sneakers",
+                    "price": 99.99,
+                    "description": "Clean white sneakers with comfortable sole. Goes with everything.",
+                    "category": "shoes",
+                    "image": "white-sneakers.jpg",
+                    "stock": 20,
+                    "timestamp": "2025-01-19 11:30:00"
+                },
+                "quantity": 1
+            }
+        ],
+        "total": 549.9399999999999,
+        "date": "2025-09-26 22:30:25",
+        "status": "pending"
+    }
+]

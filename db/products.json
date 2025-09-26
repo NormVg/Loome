@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Classic White T-Shirt",
+    "price": 29.99,
+    "description": "Premium cotton t-shirt with a relaxed fit. Perfect for everyday wear.",
+    "category": "tops",
+    "image": "white-tshirt.jpg",
+    "stock": 15,
+    "timestamp": "2025-01-15 10:30:00"
+  },
+  {
+    "id": 2,
+    "name": "Black Denim Jacket",
+    "price": 89.99,
+    "description": "Slim-fit denim jacket in classic black. Versatile piece for any wardrobe.",
+    "category": "tops",
+    "image": "black-jacket.jpg",
+    "stock": 8,
+    "timestamp": "2025-01-16 14:20:00"
+  },
+  {
+    "id": 3,
+    "name": "Floral Summer Dress",
+    "price": 79.99,
+    "description": "Light and airy dress with beautiful floral print. Perfect for warm weather.",
+    "category": "dresses",
+    "image": "floral-dress.jpg",
+    "stock": 12,
+    "timestamp": "2025-01-17 09:15:00"
+  },
+  {
+    "id": 4,
+    "name": "Little Black Dress",
+    "price": 129.99,
+    "description": "Elegant black dress for special occasions. Timeless and sophisticated.",
+    "category": "dresses",
+    "image": "black-dress.jpg",
+    "stock": 6,
+    "timestamp": "2025-01-18 16:45:00"
+  },
+  {
+    "id": 5,
+    "name": "White Sneakers",
+    "price": 99.99,
+    "description": "Clean white sneakers with comfortable sole. Goes with everything.",
+    "category": "shoes",
+    "image": "white-sneakers.jpg",
+    "stock": 20,
+    "timestamp": "2025-01-19 11:30:00"
+  },
+  {
+    "id": 6,
+    "name": "Black Ankle Boots",
+    "price": 149.99,
+    "description": "Stylish black ankle boots with a slight heel. Perfect for autumn and winter.",
+    "category": "shoes",
+    "image": "black-boots.png",
+    "stock": 10,
+    "timestamp": "2025-01-20 13:20:00"
+  },
+  {
+    "id": 7,
+    "name": "Leather Crossbody Bag",
+    "price": 69.99,
+    "description": "Genuine leather crossbody bag in tan. Spacious and stylish.",
+    "category": "accessories",
+    "image": "crossbody-bag.jpg",
+    "stock": 14,
+    "timestamp": "2025-01-21 15:10:00"
+  },
+  {
+    "id": 8,
+    "name": "Gold Statement Necklace",
+    "price": 39.99,
+    "description": "Bold gold necklace that makes a statement. Perfect for special occasions.",
+    "category": "accessories",
+    "image": "gold-necklace.jpg",
+    "stock": 18,
+    "timestamp": "2025-01-22 12:00:00"
+  },
+  {
+    "id": 9,
+    "name": "Striped Long Sleeve",
+    "price": 49.99,
+    "description": "Comfortable striped long sleeve shirt. Great for layering or wearing alone.",
+    "category": "tops",
+    "image": "striped-shirt.png",
+    "stock": 11,
+    "timestamp": "2025-01-23 08:45:00"
+  }
+]
